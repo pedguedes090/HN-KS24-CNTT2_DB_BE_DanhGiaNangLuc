@@ -28,6 +28,8 @@ CREATE TABLE showtimes (
     start_time      TIMESTAMP NOT NULL,
     price           BIGINT    NOT NULL,
     available_seats INT       NOT NULL,
+    -- Mục 4.3.4b: cơ sở dữ liệu tự chặn số ghế âm, kể cả khi có đường ghi khác đi qua tầng service.
+    CONSTRAINT chk_showtimes_available_seats CHECK (available_seats >= 0),
     CONSTRAINT fk_showtimes_movie FOREIGN KEY (movie_id) REFERENCES movies (id),
     CONSTRAINT fk_showtimes_room  FOREIGN KEY (room_id)  REFERENCES rooms (id)
 );
