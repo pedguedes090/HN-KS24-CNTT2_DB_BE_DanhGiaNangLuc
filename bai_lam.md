@@ -1,8 +1,10 @@
 # Bài làm CinemaBox – Database + Backend
 
-Họ tên:
-Mã sinh viên:
-Lớp:
+Họ tên: Nguyễn Đăng Dương
+
+Mã sinh viên: PTIT-HN-092
+
+Lớp: CNTT2
 
 ## Pha 1 (không dùng AI)
 
